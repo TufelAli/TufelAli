@@ -1,7 +1,7 @@
 # Hi, I'm Tufel Ali Qureshi
 
 **QA Automation Engineer (SDET) | Financial Services | AI-Assisted Testing**  
-4+ years building scalable UI, API, data-quality, and performance automation frameworks for regulated financial systems (Payments, Cash Management, Trade Lifecycle, Fixed Income, AML).  
+5+ years building scalable UI, API, data-quality, and performance automation frameworks for regulated financial systems (Payments, Cash Management, Trade Lifecycle, Fixed Income, AML).  
 **AWS Certified Solutions Architect – Associate** | **ISTQB CTFL** | Open to relocation & employer visa sponsorship
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tufel--ali-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/tufel-ali/)
