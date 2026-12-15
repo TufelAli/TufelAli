@@ -29,6 +29,12 @@
 | [`java-bdd-selenium-starter`](https://github.com/TufelAli/java-bdd-selenium-starter) | Java 17, Maven, Cucumber, Selenium | BDD Cucumber feature framework with Page Object Model |
 | [`api-contract-testing`](https://github.com/TufelAli/api-contract-testing) | Python, Pytest, Requests, WireMock | API contract checks, negative boundary cases & JSON Schema validation |
 
+### DevOps, Cloud & CI/CD Infrastructure
+| Project | Stack | Focus |
+|---|---|---|
+| [`ephemeral-test-env-runner`](https://github.com/TufelAli/ephemeral-test-env-runner) | Docker Compose, PostgreSQL, AWS CloudFormation, Lambda | Isolated deploy-destroy QA environments with DB seeding & Lambda TTL auto-reaper |
+| [`gitlab-jenkins-parallel-qa-pipeline`](https://github.com/TufelAli/gitlab-jenkins-parallel-qa-pipeline) | Jenkins Shared Lib, GitLab CI, GitHub Actions, Python | Duration-balanced LPT test sharding, JUnit XML merger & release quality gate |
+
 ### Data Quality & Test Design
 | Project | Stack | Focus |
 |---|---|---|
