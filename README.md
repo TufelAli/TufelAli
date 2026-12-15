@@ -11,9 +11,12 @@
 
 ## Featured Portfolio Projects
 
-### AI-Assisted QA & Framework Migration
+### AI-Assisted QA, Skills & Framework Migration
 | Project | Stack | Focus |
 |---|---|---|
+| [`ai-qa-skills-toolkit`](https://github.com/TufelAli/ai-qa-skills-toolkit) | `SKILL.md`, Cursor, Copilot, Python | Reusable AI SDET skills, cross-tool rules & static guardrail evaluator for AI-generated tests |
+| [`qa-mcp-server`](https://github.com/TufelAli/qa-mcp-server) | Python, MCP (JSON-RPC 2.0) | Model Context Protocol server exposing pairwise generation, flakiness audit & requirement coverage tools |
+| [`ai-story-to-bdd-generator`](https://github.com/TufelAli/ai-story-to-bdd-generator) | Python, Gherkin BDD, RTM | Converts financial user stories into tagged BDD scenarios & requirement traceability matrices |
 | [`selenium-to-playwright-migration-kit`](https://github.com/TufelAli/selenium-to-playwright-migration-kit) | TypeScript, Playwright, Java/Selenium, Node.js | AI-assisted Selenium-to-Playwright migration, reusable AI skill rules, parity verification & runtime benchmark |
 | [`ai-regression-triage-agent`](https://github.com/TufelAli/ai-regression-triage-agent) | Python, JUnit XML, Playwright JSON, Teams Cards | Failure root-cause triage, Kibana log correlation, weekly trend analysis & email/Teams reporting |
 | [`regression-insights-reporter`](https://github.com/TufelAli/regression-insights-reporter) | Python, Pytest | Deterministic regression summary & failure categorization reporter |
@@ -38,7 +41,7 @@
 
 - **Languages:** Java, Python, TypeScript, JavaScript, SQL, C, C++
 - **Automation & Performance:** Playwright, Selenium, Cucumber/BDD, REST Assured, Karate, Pytest, JUnit/TestNG, Gatling, WireMock
-- **AI-Assisted Engineering:** Claude, GitHub Copilot, Cursor, reusable AI migration skills & grounded failure triage
+- **AI-Assisted Engineering:** Claude, GitHub Copilot, Cursor, reusable AI skills (`SKILL.md`), MCP servers, BDD test design & grounded failure triage
 - **Cloud & CI/CD:** AWS (Solutions Architect – Associate, Cloud Practitioner), Azure Fundamentals, Security Fundamentals, Jenkins, GitLab, Docker, Maven
 - **Domain:** Payments, Cash Management, Trade Life Cycle, Fixed Income, Equity, Asset Management, AML Compliance
 
