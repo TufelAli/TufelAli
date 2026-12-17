@@ -41,6 +41,11 @@
 | [`aml-data-quality-tests`](https://github.com/TufelAli/aml-data-quality-tests) | Python, Pytest, Pandas | AML scenario validation, threshold checks & TDD-style data quality |
 | [`pairwise-test-data-generator`](https://github.com/TufelAli/pairwise-test-data-generator) | Python, Pytest | Combinatorial pairwise test matrix generation for complex workflows |
 
+### Front-End & Interactive Web
+| Project | Stack | Focus |
+|---|---|---|
+| [`wedding-invitation-demo`](https://github.com/TufelAli/wedding-invitation-demo) | Next.js 16, React 19, TypeScript, Tailwind CSS | Interactive digital invitation template with perspective switching, canvas scratch reveal & static export |
+
 ---
 
 ## Core Tech Stack & Certifications
