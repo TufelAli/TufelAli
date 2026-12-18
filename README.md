@@ -4,6 +4,7 @@
 5+ years building scalable UI, API, data-quality, and performance automation frameworks for regulated financial systems (Payments, Cash Management, Trade Lifecycle, Fixed Income, AML).  
 **AWS Certified Solutions Architect – Associate** | **ISTQB CTFL** | Open to relocation & employer visa sponsorship
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-tufelali.github.io-FFDB70?style=flat&logo=githubpages&logoColor=1E1E1F)](https://tufelali.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tufel--ali-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/tufel-ali/)
 [![Email](https://img.shields.io/badge/Email-tufelq6.998%40gmail.com-EA4335?style=flat&logo=gmail)](mailto:tufelq6.998@gmail.com)
 
@@ -44,6 +45,7 @@
 ### Front-End & Interactive Web
 | Project | Stack | Focus |
 |---|---|---|
+| [`TufelAli.github.io`](https://github.com/TufelAli/TufelAli.github.io) | HTML5, CSS3, JavaScript, GitHub Pages | Live personal SDET & AI-QA portfolio website ([tufelali.github.io](https://tufelali.github.io/)) with hash routing, resume PDF download & project showcase |
 | [`wedding-invitation-demo`](https://github.com/TufelAli/wedding-invitation-demo) | Next.js 16, React 19, TypeScript, Tailwind CSS | Interactive digital invitation template with perspective switching, canvas scratch reveal & static export |
 
 ---
