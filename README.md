@@ -26,6 +26,8 @@
 | Project | Stack | Focus |
 |---|---|---|
 | [`payments-trade-api-perf-suite`](https://github.com/TufelAli/payments-trade-api-perf-suite) | Java 17, REST Assured, WireMock, Gatling, Jenkins | Synthetic payments & fixed-income trade lifecycle API contracts, SLA load gates & CI/CD |
+| [`fintech-owasp-api-security-suite`](https://github.com/TufelAli/fintech-owasp-api-security-suite) | Python, SQLite, HMAC JWT, OWASP Top 10 | Automated BOLA/IDOR, JWT none/tamper/expiry, mass assignment, rate limit & idempotency checks |
+| [`karate-payments-bdd-suite`](https://github.com/TufelAli/karate-payments-bdd-suite) | Karate DSL, JUnit 5, Maven, Karate Mock | Multi-currency payment authorization, idempotency replay, FX schema & webhook BDD suite |
 | [`playwright-ui-api-starter`](https://github.com/TufelAli/playwright-ui-api-starter) | TypeScript, Playwright, GitHub Actions | UI + API automation starter with POM, fixtures, tags & HTML reporting |
 | [`java-bdd-selenium-starter`](https://github.com/TufelAli/java-bdd-selenium-starter) | Java 17, Maven, Cucumber, Selenium | BDD Cucumber feature framework with Page Object Model |
 | [`api-contract-testing`](https://github.com/TufelAli/api-contract-testing) | Python, Pytest, Requests, WireMock | API contract checks, negative boundary cases & JSON Schema validation |
@@ -34,6 +36,7 @@
 | Project | Stack | Focus |
 |---|---|---|
 | [`ephemeral-test-env-runner`](https://github.com/TufelAli/ephemeral-test-env-runner) | Docker Compose, PostgreSQL, AWS CloudFormation, Lambda | Isolated deploy-destroy QA environments with DB seeding & Lambda TTL auto-reaper |
+| [`aws-event-driven-qa-harness`](https://github.com/TufelAli/aws-event-driven-qa-harness) | Python, AWS CloudFormation, S3, Lambda, SQS/DLQ, DynamoDB | Event-driven settlement ingestion harness verifying batch idempotency, checksums & DLQ redrive |
 | [`gitlab-jenkins-parallel-qa-pipeline`](https://github.com/TufelAli/gitlab-jenkins-parallel-qa-pipeline) | Jenkins Shared Lib, GitLab CI, GitHub Actions, Python | Duration-balanced LPT test sharding, JUnit XML merger & release quality gate |
 
 ### Data Quality & Test Design
